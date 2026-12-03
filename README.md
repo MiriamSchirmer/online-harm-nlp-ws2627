@@ -155,15 +155,8 @@ Introduction, admin, outline.
 > - **Timeline:** next steps, what should be done by when (roughly), what will you have accomplished by the next presentation (realistic goals, progress will be graded based on your goals)
 > - **Open questions:** end with one or two questions on which you would like feedback, what you are currently struggling with
 >
-> Presentations are assessed as a whole using the following criteria:
->
-> | Criterion | Description |
-> | --------- | --------------- |
-> | Research question and motivation | Clear, relevant and grounded in the literature |
-> | Data and method | Suited to the question; choices are explained |
-> | Results (if applicable) | Correctly interpreted, limitations named |
-> | Presentation | Structure, clarity, timing |
->
+> Presentations are assessed as a whole based on whether the above points have been fulfilled, choices are explained, results are correctly interpreted (where applicable). Overall structure, clarity, and timing are also part of the assessment.
+> 
 > [NOTE:] Things can go wrong, topics can change. If you present a different approach in the final presentation, it is fine as long as you explain (this will replace the previous progress goals).
 
 #### Session 8 (10 December). Mid-term presentations I
