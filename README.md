@@ -149,7 +149,7 @@ Introduction, admin, outline.
 > This first presentation is about the **design** of your project. You should present a plan to get feedback on initial ideas. Presenting first **results** is **optional**. Your presentation should contain (mandatory, except where it states "optional"):
 > - **Research question:** what you want to find out and why is it relevant (refer to at least 2 papers)
 > - **Data:** source, size, example, labels or variables you need (if applicable)
-> - **Method:** what method you plan to use and why it fits your question
+> - **Method:** what method you plan to use and why it fits your question - if you're project is based on an existing paper, it should be clear what your methodological contribution is
 > - **First look (optional!):** first descriptive results or a first test of your method
 > - **Report deadline:** tell us which deadline you choose (mid-February or end of March)
 > - **Timeline:** next steps, what should be done by when (roughly), what will you have accomplished by the next presentation (realistic goals, progress will be graded based on your goals)
