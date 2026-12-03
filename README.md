@@ -163,6 +163,8 @@ Introduction, admin, outline.
 > | Data and method | Suited to the question; choices are explained |
 > | Results (if applicable) | Correctly interpreted, limitations named |
 > | Presentation | Structure, clarity, timing |
+>
+> [NOTE:] Things can go wrong, topics can change. If you present a different approach in the final presentation, it is fine as long as you explain (this will replace the previous progress goals).
 
 #### Session 8 (10 December). Mid-term presentations I
 
