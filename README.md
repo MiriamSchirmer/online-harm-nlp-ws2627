@@ -130,14 +130,18 @@ Introduction, admin, outline.
 <details open>
 <summary><img src="https://img.shields.io/badge/Part%202-Applications-34495E?style=flat-square" alt="Part 2: Applications" height="36"> &nbsp;sessions 5 to 9</summary>
 
+### Part 2.1: Applications (sessions 5 to 7)
+
 #### Session 5 (19 November). Practical methods overview and guided topic brainstorming
 
 #### Session 6 (26 November). Practical: Automated fact-checking
 
 #### Session 7 (3 December). Practical: Prompting
 
+### Part 2.2: Mid-term presentations (sessions 8 and 9)
+
 > [!NOTE]
-> **Mid-term presentations (Sessions 8 and 9).** Five teams present per session. Each team has 15 minutes:
+> Five teams present per session. Each team has 15 minutes:
 >
 > - **10 minutes** presentation, **5 minutes** discussion (strict timing)
 > - **Research question:** what you want to find out and why it matters (refer to 1–2 papers)
