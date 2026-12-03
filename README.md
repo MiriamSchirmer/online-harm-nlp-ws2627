@@ -76,16 +76,6 @@ Projects are done in pairs (individual projects on request). Please submit a sho
 
 Each group receives one shared grade for the mid-term presentation, the final presentation and the report. Groups may divide the work as they see fit, but all members are expected to understand the entire project, to present and to answer questions. During the discussion, questions may be addressed to any group member about any part of the project. Reports should include a brief statement of each member's contributions.
 
-Presentations are assessed as a whole using the following criteria:
-
-| Criterion | Description |
-| --------- | --------------- |
-| Research question and motivation | Clear, relevant and grounded in the literature |
-| Data and method | Suited to the question; choices are explained |
-| Results | Correctly interpreted, limitations named |
-| Presentation | Structure, clarity, timing |
-| Discussion | Questions are moderated by the group |
-
 ---
 
 ### Applied political/social science papers
@@ -145,6 +135,29 @@ Introduction, admin, outline.
 #### Session 6 (26 November). Practical: Automated fact-checking
 
 #### Session 7 (3 December). Practical: Prompting
+
+> [!NOTE]
+> **Mid-term presentations (Sessions 8 and 9).** Five teams present per session. Each team has 15 minutes:
+>
+> - **10 minutes** presentation, **5 minutes** discussion (strict timing)
+> - **Research question:** what you want to find out and why it matters (refer to 1–2 papers)
+> - **Data:** source, size, one example post, and the labels or variables you need
+> - **Method:** what you plan to use (e.g. dictionary, topic model, classifier, LLM prompting) and why it fits your question
+> - **First look (optional):** first descriptive results or a first test of your method, if you have them
+> - **LLM as annotator:** if you plan to use one, show one prompt and say how you will test it
+> - **Open questions:** end with one or two questions on which you would like feedback
+> - **Report deadline:** tell us which deadline you choose (mid-February or end of March)
+> - All team members present
+>
+> Presentations are assessed as a whole using the following criteria:
+>
+> | Criterion | Description |
+> | --------- | --------------- |
+> | Research question and motivation | Clear, relevant and grounded in the literature |
+> | Data and method | Suited to the question; choices are explained |
+> | Results | Correctly interpreted, limitations named |
+> | Presentation | Structure, clarity, timing |
+> | Discussion | Questions are moderated by the group |
 
 #### Session 8 (10 December). Mid-term presentations I
 
