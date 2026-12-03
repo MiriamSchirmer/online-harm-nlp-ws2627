@@ -140,18 +140,20 @@ Introduction, admin, outline.
 
 ### Part 2.2: Mid-term presentations (sessions 8 and 9)
 
-> [!NOTE]
-> Five teams present per session. Each team has 15 minutes:
+> #### Presentation: Content and Grading Information
 >
+> General Information
 > - **10 minutes** presentation, **5 minutes** discussion (strict timing)
-> - **Research question:** what you want to find out and why it matters (refer to 1–2 papers)
-> - **Data:** source, size, one example post, and the labels or variables you need
-> - **Method:** what you plan to use (e.g. dictionary, topic model, classifier, LLM prompting) and why it fits your question
-> - **First look (optional):** first descriptive results or a first test of your method, if you have them
-> - **LLM as annotator:** if you plan to use one, show one prompt and say how you will test it
-> - **Open questions:** end with one or two questions on which you would like feedback
-> - **Report deadline:** tell us which deadline you choose (mid-February or end of March)
 > - All team members present
+>
+> This first presentation is about the **design** of your project. You should present a plan to get feedback on initial ideas. Presenting first **results** is **optional**. Your presentation should contain (mandatory, except where it states "optional"):
+> - **Research question:** what you want to find out and why is it relevant (refer to at least 2 papers)
+> - **Data:** source, size, example, labels or variables you need (if applicable)
+> - **Method:** what method you plan to use and why it fits your question
+> - **First look (optional!):** first descriptive results or a first test of your method
+> - **Report deadline:** tell us which deadline you choose (mid-February or end of March)
+> - **Timeline:** next steps, what should be done by when (roughly), what will you have accomplished by the next presentation (realistic goals, progress will be graded based on your goals)
+> - **Open questions:** end with one or two questions on which you would like feedback, what you are currently struggling with
 >
 > Presentations are assessed as a whole using the following criteria:
 >
@@ -159,9 +161,8 @@ Introduction, admin, outline.
 > | --------- | --------------- |
 > | Research question and motivation | Clear, relevant and grounded in the literature |
 > | Data and method | Suited to the question; choices are explained |
-> | Results | Correctly interpreted, limitations named |
+> | Results (if applicable) | Correctly interpreted, limitations named |
 > | Presentation | Structure, clarity, timing |
-> | Discussion | Questions are moderated by the group |
 
 #### Session 8 (10 December). Mid-term presentations I
 
